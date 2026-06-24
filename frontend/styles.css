@@ -1,1 +1,69 @@
-/* Add your CSS rules here */
+#root{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+body{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.capital-list{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 20%;
+    max-height: 100dvh;
+    overflow: scroll;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.capital-weather{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    max-height: 100dvh;
+}
+
+h1,h2,h3,h4{
+    text-align: center;
+    color: rgb(46, 50, 123);
+    max-width: 200px;
+}
+
+#windDirection {
+    max-width: 40px;
+    width: 100%;
+    max-height: 40px;
+    height: 100%;
+}
+
+#weatherCondition{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    color: rgb(46, 50, 123);
+}
+
+#weatherConditionIcon{
+    max-width: 45;
+    width: 100%;
+    max-height: 45;
+    height: 100%;
+}
+
+#windKph{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    color: rgb(46, 50, 123);
+}
+
+.capital-list>li:hover{
+    color: #008F11;
+}
