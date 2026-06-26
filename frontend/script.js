@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", loadEvent);
 const weatherAPIKey = "1fc285c8f2524f208ca82009262406";
 const currencyAPIKey = "fca_live_GV3eK44hVPjx1dMWPkzQJKQmNsOW3YMVyYYnnSVY"
 const weatherURLBase = `http://api.weatherapi.com/v1/current.json?key=${weatherAPIKey}&q=`; //Base + capital name = full URL
-const allCountriesBase = "https://jvvkjy8utk.execute-api.eu-central-1.amazonaws.com/tourist/api/countries/all";
+const allCountriesURL = "https://jvvkjy8utk.execute-api.eu-central-1.amazonaws.com/tourist/api/countries/all";
 const oneCountryBase = "https://jvvkjy8utk.execute-api.eu-central-1.amazonaws.com/tourist/api/countries/by-cca3/";  //Base + cca3 = full URL
 const currencyURLBase = `https://api.freecurrencyapi.com/v1/latest?apikey=${currencyAPIKey}&currencies=EUR%2CUSD%2CGBP&base_currency=` //Base + origin currency = full URL
 let currentIndex;
@@ -44,7 +44,7 @@ async function loadEvent(){
 }
 
 async function getCapitalData(){
-    const countries = await fetchData(allCountriesBase);
+    const countries = await fetchData(allCountriesURL);
     for (let country of countries){
         for (let capital of country.capitals){
             singleCapitals.push({name: country.name, cca3: country.cca3, capital: capital});
